@@ -1,4 +1,8 @@
 Group member:NoorSidra(144) and RameenEzwaJanjua(149)
+
+
+
+
 🎓 AI Student Performance Assistant
 A professional, role-based AI-powered educational management platform built with Streamlit, scikit-learn, and Plotly — supporting SDG 4: Quality Education, Vision 2030, and Vision 2035.
 
